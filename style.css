@@ -1,0 +1,153 @@
+/* ============================================================
+   style.css - every rule on the site, with a note on what it does.
+   the html handles structure, all color and spacing lives here.
+   ============================================================ */
+
+/* page background: dark purple gradient, fixed so it does not slide
+   when you scroll. also sets the default text color. */
+body {
+background: linear-gradient(165deg, #150a24 0%, #22103a 28%, #2c1550 52%, #1b0e30 78%, #120821 100%);
+background-attachment: fixed;
+font-family: sans-serif;
+padding: 20px;
+color: #e7dcf6;
+}
+
+/* h1 = big page title. background + background-clip turns the text
+   itself into a gradient instead of a solid color. */
+h1 {
+color: #d3b3ff;
+background: linear-gradient(90deg, #d3b3ff 0%, #8b3fc4 55%, #4ade80 100%);
+-webkit-background-clip: text;
+background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+
+/* h2 = section headings (app names and box titles). same gradient trick. */
+h2 {
+color: #c9a4ff;
+background: linear-gradient(90deg, #c9a4ff 0%, #8b3fc4 55%, #34d399 100%);
+}
+
+/* h3 = the text inside boxes and list items. normal weight so it reads
+   as text instead of another heading. */
+h3 { color: #d5c9e8; font-weight: normal; }
+
+/* every link: lavender normally, mint on hover, with a fade so the
+   color change is smooth */
+a { color: #c9a4ff; text-decoration: none; transition: color 0.2s ease; }
+a:hover { text-decoration: underline; color: #4ade80; }
+
+/* id colors. these ids sit on the app links and the nav jumps to them.
+   #it = nexus, #tl = vrcx, #id = vrcnext, #wh = vrcosc, #tk = magic chatbox */
+#it { color: #b69cff; }
+#tl { color: #c3cfe2; }
+#id { color: #e8c89a; }
+#wh { color: #c9a4ff; }
+#tk { color: #6ee7a8; }
+
+/* class colors used on the note text under each app */
+.py { color: #cdc3e0; }
+.ty { color: #c3cfe2; }
+.to { color: #e0c8ea; }
+.wt { color: #cfc0e8; }
+.tp { color: #cbd6e8; }
+
+/* square bullets instead of round ones */
+ul { list-style-type: square; }
+
+/* app logos: fixed 64px box, object-fit stops the logo stretching */
+img { width: 64px; height: 64px; object-fit: contain; }
+
+/* one card per app: rounded dark panel, gradient top border and a
+   shadow so it lifts off the purple background */
+section {
+margin-top: 20px;
+padding: 14px 18px 8px 18px;
+border-radius: 10px;
+border-top: 4px solid #6b1fa8;
+border-image: linear-gradient(90deg, #8b3fc4, #5b21b6 45%, #1b7f4b 100%) 1;
+background: linear-gradient(150deg, rgba(107,31,168,0.30) 0%, rgba(45,20,70,0.62) 45%, rgba(30,14,48,0.72) 75%, rgba(20,30,28,0.6) 100%);
+box-shadow: 0 3px 14px rgba(0,0,0,0.35);
+}
+
+/* link lists: the quick links block and the find me here block */
+.links li { margin: 8px 0; font-size: 18px; }
+.links a { color: #c9a4ff; font-weight: bold; }
+
+/* small italic credit line */
+.credit { color: #a493bd; font-style: italic; margin-top: 25px; }
+
+/* big safety box: dark amber card with a bright orange left bar */
+.warning {
+background: linear-gradient(135deg, #3a2109 0%, #4a2a0c 60%, #2f1b06 100%);
+border-left: 8px solid #f59e0b;
+padding: 15px 20px;
+border-radius: 10px;
+margin: 20px 0;
+box-shadow: 0 3px 14px rgba(0,0,0,0.35);
+}
+.warning h2 { margin-top: 0; }
+.warning h3 { color: #ffd9a8; }
+
+/* the red watch out line under each app and tool */
+.watch {
+color: #ffb98a;
+font-weight: bold;
+background: linear-gradient(90deg, rgba(194,65,12,0.35) 0%, rgba(120,53,15,0.22) 100%);
+padding: 10px 14px;
+border-left: 4px solid #f97316;
+border-radius: 6px;
+}
+
+/* green before you start box */
+.before {
+background: linear-gradient(135deg, #0f2a1e 0%, #123a2b 60%, #0d2a2a 100%);
+border-left: 8px solid #22c55e;
+padding: 12px 20px;
+border-radius: 10px;
+margin: 20px 0;
+box-shadow: 0 3px 14px rgba(0,0,0,0.35);
+}
+.before h2 { margin-top: 0; }
+.before h3 { color: #cdf0dd; }
+
+/* the last checked note at the bottom */
+.updated { color: #a493bd; font-size: 14px; }
+
+/* the h3 tool links in the other tools section */
+.tool { color: #7dd3c0; font-weight: bold; }
+.tool:hover { color: #c9a4ff; }
+
+/* top jump bar: purple to green sweep with a dark shadow */
+nav {
+background: linear-gradient(90deg, #2a0f45 0%, #4b1e73 32%, #6b1fa8 62%, #1b7f4b 100%);
+padding: 12px 16px;
+border-radius: 8px;
+margin-bottom: 20px;
+border-bottom: 2px solid #8b3fc4;
+box-shadow: 0 4px 16px rgba(0,0,0,0.45);
+}
+nav a {
+color: #f0e6ff;
+font-weight: bold;
+font-size: 16px;
+margin-right: 16px;
+}
+nav a:hover { color: #6ee7a8; }
+
+/* footer card: copyright, the no ads note and back to top */
+footer {
+margin-top: 30px;
+padding: 14px 18px;
+border-radius: 10px;
+border-top: 3px solid #6b1fa8;
+border-image: linear-gradient(90deg, #8b3fc4, #5b21b6 50%, #1b7f4b 100%) 1;
+background: linear-gradient(180deg, rgba(70,30,110,0.45) 0%, rgba(26,12,42,0.85) 100%);
+}
+footer h3 { color: #cdbfe0; font-size: 15px; margin: 6px 0; }
+footer a { color: #c9a4ff; font-weight: bold; }
+footer a:hover { color: #6ee7a8; }
+
+/* highlight color when you select text */
+::selection { background-color: #6b1fa8; color: #f4ecff; }

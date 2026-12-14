@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>bens recomendations of vrchat aplicatoins</title>
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="bens list of vrchat tools that actually help: nexus, vrcx, vrcnext, vrcosc and magic chatbox, with safety warnings and how to install each one.">
+<meta name="author" content="ben / benkillingit">
+<meta name="theme-color" content="#a06bd4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236b1fa8'/%3E%3Ctext x='16' y='24' font-size='21' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3Eb%3C/text%3E%3C/svg%3E">
+<!-- links open in the same tab so page jumps scroll down instead of reloading -->
+</head><nav>
+<a href="#">top</a>
+<a href="#it">nexus</a>
+<a href="#tl">vrcx</a>
+<a href="#id">vrcnext</a>
+<a href="#wh">vrcosc</a>
+<a href="#tk">magic chatbox</a>
+</nav>
+<body>
+<!-- ==========================================================
+PAGE MAP - what this file does, top to bottom
+1. head above: title, stylesheet link, meta tags (description, author,
+theme color), favicon, plus a note that links open in the same tab so
+# jumps scroll instead of reloading.
+2. nav (just above body): purple jump bar. each href="#xx" scrolls to
+id="xx" below (it = nexus, tl = vrcx, id = vrcnext, wh = vrcosc,
+tk = magic chatbox).
+3. div.warning: the big safety block. plain ul of li + h3 items,
+styled amber/red by the .warning rule in style.css.
+4. div.before: green "before you start" box, same list markup,
+styled by the .before rule.
+5. one section per app (nexus, vrcx, vrcnext, vrcosc, magic chatbox).
+each one is: h2 with the link and the id the nav points at, an img
+logo (base64 inside the tag so it cannot break if a site goes down),
+a ul of h3 notes, and p.watch for the red warning line.
+6. section "other tools worth knowing": same pattern, but the tool
+names are h3.tool links instead of big app blocks.
+7. section "every link in one place": ul.links of download links.
+8. section with h1 "im ben": about me plus ul.links to my github,
+youtube, itch and vrchat.
+9. footer: copyright, no ads / no trackers note, contact, back to top.
+========================================================== -->
+<h1>bens recomended of vrchat aplications</h1>
+<div class="warning">
+<h2>read this before you install anything</h2>
+<ul>
+<li><h3>none of these apps are made by vrchat. vrchat does not officially support third party clients or tools that use its api, so if something goes wrong it is your account on the line, not theirs.</h3></li>
+<li><h3>only download from the official site or github linked on this page. never run a setup.exe from a discord dm, a youtube comment or a reupload.</h3></li>
+<li><h3>never type your vrchat login into anything except vrchat itself or an app you actually trust. test new tools on an account you would not miss first.</h3></li>
+<li><h3>windows saying "unknown publisher" is normal for small devs, but still scan what you download and check the release page has real activity and comments.</h3></li>
+<li><h3>every app here can read your local vrchat files or control your avatar. anything that can control your avatar can be abused if you run the wrong build.</h3></li>
+<li><h3>osc apps open a port on your pc. keep it on your own network and never port forward it to the internet.</h3></li>
+</ul>
+</div>
+<div class="before">
+<h2>before you start</h2>
+<ul>
+<li><h3>turn on osc inside vrchat: action menu, then options, then osc, then enabled. most of these need it.</h3></li>
+<li><h3>vrcx, vrcnext, vrcosc and magic chatbox are windows apps. nexus is the one that runs on the quest itself.</h3></li>
+<li><h3>keep vrchat updated. old tools break every time vrchat patches, so check the releases page for a new version first.</h3></li>
+<li><h3>some features are paid. the free version of each still works, so do not buy anything before you know you will use it.</h3></li>
+<li><h3>this page is fan made and not affiliated with vrchat inc. all credit goes to the devs who made these tools.</h3></li>
+</ul>
+</div>
+<section>
+<h2><a href="https://vrc-nexus.online" id="it">vrc nexus</a></h2>
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAASFBMVEVjVqKpmtlFOoltXciFeLBBOXFOR2mShbggGzY7MYPEtPY4Mk6FdNMIBRKOevMYEzIRDSQzKmoiHEsrJFSWgf0dGEE8M3R3ZdTtBq9ZAAAAGHRSTlP////////////////////////////////gEcFnAAABv0lEQVR42u3V3ZajIAwA4CAoalsgBOH933QT/Cl21nbnbvacyV2VDwmQFB7fDPgFPxeELT4An/0xtI1LQE5T8DLENxE80CVwrvOv0ZeEb4CDuCzH4GVBzc+wXVYDUEAqGNnUiBFc4mf54gsV8Igu7rE+cUhQo/d/A7IsIqog72CQMEoNLQjkDoFIEhvIWwqDUifg8w6Sxkqm9WfPm/sII5GC8xcQa4419Y4Jdk8QRqvM4E8AeSllF647Af+4zUrdXpNOT1ETOUB4ENjZji0gwrp4/Ux9WkHKYYTZjMPYnIMHEMCLn+AQetIppQK9mVV/PrjB9pKDCMBDiNYAapb9PwFj5WLjvnTY8nalg7tSpudNbYG3qhbNBmgVRebmyaED8v70BZDzEJAkgO9cnECmVoovUHFJdqkF/KJuwKI1z9pnmXkdLKN5ZfkF3Cy/tgbAqC0M9Iha19HuK2AygDHWGsMKKHLhREI4jjBfFJCHUu5cpGstUIRPQK53Sp1fi41FvqdPgG/pslWzmO1mvQEQm34hBNoCegUjxCB9qDWL3D+8bpVbr2sNFkfve+u5T/oQs//nZszJfunIv39Z/yn4AyRadT8rhOweAAAAAElFTkSuQmCC" alt="vrc nexus logo">
+<ul>
+<li><h3 class="py">quest</h3>
+<ul>
+<li><h3 class="py">on meta quest it has all the features you could need</h3></li>
+</ul>
+</li>
+<li><h3 class="py">pc</h3>
+<ul>
+<li><h3 class="py">has all the features of quest but some are paid</h3></li>
+<li><h3 class="py">how to setup open the link on the text in vrc nexas or go to the meta store and click install on meta store or in the github click releases and click the setup.exe and then open it</h3></li>
+</ul>
+</li>
+</ul>
+<p class="watch">watch out: nexus is a third party vrchat client. logging into it means giving your account to code vrchat does not check, so start it on an alt and only trust the download from vrc-nexus.online.</p>
+</section>
+<section>
+<h2><a href="https://github.com/vrcx-team/vrcx" id="tl">vrcx</a></h2>
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAASFBMVEX+/v4AAAABAQFHR0cDAwM3NzdWVlaIiIgDAwMUFBQoKCh4eHjm5uaWlpbJycmqqqoDAwO2trbX19cBAQFpaWkBAQECAgIAAAAaXK7iAAAAGHRSTlP/Av77KPv8+VH7/f7//v7+bf7+z/2NswBBIHIDAAABcElEQVR42pWV27brIAhFCcYYzaW59fz/px7ExG1rYnE9ZOgoswIiQJOofVBqA/7T7yjQ3l/AguhUUHej8yeN+A5Ai/YFAq0WewZ2FNkTgcgAOhDKnYCWAioHJq/o4cjbuQQcnMCL6PzGjiUAdGLzYnouugQbG3XskPVLcxODSgObolPKLxT8AoIdOTV9BfAIBE+67SP8EuAv1P+3/xwgAc7ckhzIACoB/M5oGZiDvYFKQEGtS0YIdPFVbiKAS8jyKVoChItbRz5iAGFpUPWZPLO3gIklpLO7uyvv+a+EwvL4Aej4HAAGJtYi8Pko3Vduc2AcvGKgG2/XokuiNiNuZPoEsjJ+0Ha2ygX1KLEfNS6h3f9DO5hck0lOfpnD4n4NlPfTDFk/Kv4dJxDNiD7TsixJdOxOAtyLRs2WJOg3QPlwdQDlQ9UBzfWGxEBzpkoO9CFwOUCXpOsAGstdHdD4juZqgJZ6AdYAnsC2BiAkrv4DJjcQIM+kdoYAAAAASUVORK5CYII=" alt="vrcx logo">
+<ul>
+<li><h3 class="ty">its pc only app it only able yo be use on pc or pcvr</h3></li>
+<li><h3 class="ty">it is vrchat loging systems</h3></li>
+<li><h3 class="ty">you can change avatars thru it</h3></li>
+<li><h3 class="ty">it has anti crash system in place in case of if youn crash relounches the game after it closes it</h3></li>
+<li><h3 class="ty">how to install vrcx go the github goe to releases and glick setup .exe and install and open it</h3></li>
+</ul>
+<p class="watch">watch out: vrcx reads your local vrchat log files, which means your friends, avatars and messages are stored on your pc. treat that folder like a password and keep the app updated.</p>
+</section>
+<section>
+<h2><a href="https://github.com/shinyflvre/VRCNext" id="id">vrcnext</a></h2>
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAASFBMVEX+/v4AAAA0NDRdXV1WVlZ2dnYWFhalpaVnZ2fn5+cnJyfW1tZJSUm6urrDw8OJiYmYmJjMzMyxsbGenp7e3t7v7+8AAAAAAACC27jcAAAAGHRSTlP9AAsiHTYCayrRBrQUiJVJW6R7YsHgAABN2LOtAAABsklEQVR42r2W6ZbCIAyFA4VQttZWff9XndxgtbPDmXMmP1AwH2S5lZIZNPoDwMl+Y4k/A2nd6AfLq30H8IV+tcAvwGbqsFgOwFKnlQZw7AUoKRC6/WkBYGnAigDXEaAKEEcAYhqKSGIiNwbMNI0BHsC9tjyqyCmLfe7xB8CahKVVWqIS4wnTPCdOZSe6WZ7RA4YXgGha80Rc5dBupMvj60xexlWiVy89wYknSiyiFV8/YYOsR2HYAYh8ToC4SjfEz1dF5Scvm6Qas3ysAIw7A9DUBRHlJ1BktmgZJ0zFsj8Bkq5bIPMg+wbsOLPhZ+mNkdPL+QRJmy1OCY9M7aZRojYVQJ01oSeA+DWxA6gIELWUKgSNRZdfwNIKCMBuDikiLutRZq/A+h5A2mZToNANKdLxL8F3CefaPE6Aekp3tUUejbu34pSMsDY02hydbg9fe1BzVVFpvnG/BtXVomPUVT+q1mF5u1EgDQKLGQSmQUDKPgbYQQC9HAG09/3A0tTVCcTdHVfWGQiz+9rs61Y8ASF1XbtPwHfe0w/gVnov9qT+O/e/CbjYHc7j2mXL//Ry0mdv87wNv2aQN9YAAAAASUVORK5CYII=" alt="vrcnext logo">
+<ul>
+<li><h3 class="to">it has osc conectoins to be able to control the game thru port the game has and control other apps</h3>
+<ul>
+<li><h3 class="to">like say what playing an control switch avatar</h3></li>
+</ul>
+</li>
+<li><h3 class="to">it pc app it only able to be used with pc or pcver</h3></li>
+<li><h3 class="to">how to install vrcnext click the link and go to releases and install the setup .exe and then open it</h3></li>
+</ul>
+<p class="watch">watch out: osc means it can really move you, swap your avatar and press things in game. anyone who can reach that port can do the same, so keep it on your own network and close it when you are done.</p>
+</section>
+<section>
+<h2><a href="https://github.com/VolcanicArts/VRCOSC" id="wh">vrcosc</a></h2>
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAASFBMVEX9/f0AAAABAQFISEjl5eXDw8Obm5sAAAAAAAAUFBTZ2dlXV1ejo6O2trY2NjZlZWV7e3sBAQEBAQEmJiaFhYUAAAAAAAAAAABU0tS+AAAAGHRSTlP+APz+/P3+abT+/f7+/f///S5U//+R1QCM/C3SAAABZUlEQVR42r2W63KEIAyFQ7jIRVTU3fd/1IaLa2t32zDT7vnhHNQPnCQEQXQK3gGsd2TKpgzcUI6ao7g7TAISBuDKOxRgHfBlMAHKNlhkVhjJ6lC8yZNWu7clcIDji0ZER0JUANNpZbO6vKRwfaxgME9ILxSALhDQH3bB2IDhBQAHIJmA6gWqZQMBc6yiOcagjfoRoATpFuwKHHoFQMRNdQE0kn0AzDj3AWT2PkBtJZQ8wPtSy+4BKA9/XRr/U0vj8xWy3Z8CS97pUwUiWVn3Q7bzZ6DtuNhayVbmLnIqJ7DKn8DUYqzNmFWejOarNa0WNW3RW1uNpUBdQ6DjEmpBS50v0XfLi2b1rSPRXYf32owHexVOV2JGur2+7t528xdg+KXd35zuA8RQM88HxFqLiw9Q+JY+gIi5DxDiPGyYgLgfCQlM4JEQNnAkhA9QQmIfQAmhFMoOgIhlpxO649chWZve93PyAftOFEOU4rTtAAAAAElFTkSuQmCC" alt="vrcosc logo">
+<ul>
+<li><h3 class="wt">i has control over other apps more than the other this app primarly is for conecting apps such as vr and tracking avatar reactoins</h3></li>
+<li><h3 class="wt">how to install this go tho the github linked and go to reeleases and install setup .exe and then open it</h3></li>
+</ul>
+<p class="watch">watch out: vrcosc routes signals into your other apps, so a bad config or an exposed port can send stuff you did not mean to send. know what you mapped before you play.</p>
+</section>
+<section>
+<h2><a href="https://github.com/BoiHanny/vrcosc-magicchatbox" id="tk">magic chatbox</a></h2>
+<img src="https://codehs.com/uploads/08add79830f5c959713bbb9912043eb5" alt="magic chatbox logo">
+<ul>
+<li><h3 class="tp">this mesaging system use to show poeple in game what your doing and what music your listening to</h3></li>
+<li><h3 class="tp">to install ths go to the lnk provided above and go to releases and install the setup .exe and open it</h3></li>
+</ul>
+<p class="watch">watch out: it broadcasts what you are doing and listening to into vrchat for everyone to see. check what it sends before you go afk, stream or screen share.</p>
+</section>
+<section>
+<h2>other tools worth knowing</h2>
+<h3>these are not vrchat apps. they are pc and vr tools that make vrchat better, and the same rules still apply: official download, scan it, know what it can touch.</h3>
+<h3 class="watch">safe download checklist: the repo or site has recent updates, real issues and comments, more than a few hundred downloads, and the file you grabbed is the release asset, not a random mirror.</h3>
+<h3><a href="https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings" class="tool">ovr advanced settings</a></h3>
+<ul>
+<li><h3>steamvr tool for playspace mover, drag, gravity and custom bindings. the one everyone uses for sitting down while standing in real life.</h3></li>
+</ul>
+<p class="watch">watch out: playspace mover temporarily breaks your real world safety bounds, so clear the room and do not use it in a tight space. a bad binding can move your view while you are mid step.</p>
+<h3><a href="https://xsoverlay.xyz" class="tool">xsoverlay</a></h3>
+<ul>
+<li><h3>desktop overlay inside vr. your windows, chat and media pinned to your wrist or in front of you.</h3></li>
+</ul>
+<p class="watch">watch out: everything on your desktop can be on screen in vr, including anything you forgot was open. close tabs before you stream or hop into a public world.</p>
+<h3><a href="https://github.com/matzman666/OpenVR-OverlayToolkit" class="tool">ovr toolkit</a></h3>
+<ul>
+<li><h3>pulls discord, spotify and your desktop into a floating window with proper vr keyboard support.</h3></li>
+</ul>
+<p class="watch">watch out: some integrations want a token or login. never hand over an account token you would not want someone else holding, and only run builds from the official releases page.</p>
+<h3><a href="https://github.com/SlimeVR/SlimeVR-Server" class="tool">slimevr</a></h3>
+<ul>
+<li><h3>diy full body tracking. you build small imu trackers and this server fuses them into six point tracking.</h3></li>
+</ul>
+<p class="watch">watch out: cheap clone imu boards ship with different firmware and can misbehave. the bigger risk is the batteries in diy trackers, so use protected cells, a real charger and never leave a cheap lipo charging unattended.</p>
+<h3><a href="https://github.com/tjbahc/owoTrackVRSync" class="tool">owotrack</a></h3>
+<ul>
+<li><h3>uses your phone as trackers over wifi. the free way to try body tracking before you buy anything.</h3></li>
+</ul>
+<p class="watch">watch out: your phone streams sensor data over wifi, so keep it on your own network. the project is old and mostly unmaintained, so expect to fix it yourself when it breaks.</p>
+<h3><a href="https://github.com/benaclejames/VRCFaceTracking" class="tool">vrcft (face tracking)</a></h3>
+<ul>
+<li><h3>adds eye and mouth tracking to avatars that support it, so your face moves in game.</h3></li>
+</ul>
+<p class="watch">watch out: it reads headset and camera data, and only works if the avatar you are wearing has the parameters for it. know which module you turned on before you trust it.</p>
+<h3><a href="https://vcc.docs.vrchat.com" class="tool">creator companion + modular avatar</a></h3>
+<ul>
+<li><h3>if you want to make your own avatar or world instead of just using one, start with the official creator companion, then add modular avatar to fit clothes and assets without breaking things.</h3></li>
+</ul>
+<p class="watch">watch out: uploading your own avatar means you are responsible for the assets in it. paid assets need a license that allows upload, and vrchat will remove content that breaks its rules.</p>
+</section>
+<section>
+<section>
+<h2>every link in one place</h2>
+<h3>the apps on this page</h3>
+<ul class="links">
+<li><a href="https://vrc-nexus.online">vrc nexus / vrc-nexus.online</a></li>
+<li><a href="https://github.com/vrcx-team/VRCX/releases">vrcx / github releases</a></li>
+<li><a href="https://github.com/shinyflvre/VRCNext/releases">vrcnext / github releases</a></li>
+<li><a href="https://github.com/VolcanicArts/VRCOSC/releases">vrcosc / github releases</a></li>
+<li><a href="https://github.com/BoiHanny/vrcosc-magicchatbox/releases">magic chatbox / github releases</a></li>
+</ul>
+<h3>the extra pc and vr tools</h3>
+<ul class="links">
+<li><a href="https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/releases">ovr advanced settings / github releases</a></li>
+<li><a href="https://xsoverlay.xyz">xsoverlay / xsoverlay.xyz</a></li>
+<li><a href="https://github.com/matzman666/OpenVR-OverlayToolkit/releases">ovr toolkit / github releases</a></li>
+<li><a href="https://docs.slimevr.dev">slimevr / docs.slimevr.dev</a></li>
+<li><a href="https://github.com/SlimeVR/SlimeVR-Server/releases">slimevr server / github releases</a></li>
+<li><a href="https://github.com/tjbahc/owoTrackVRSync/releases">owotrack / github releases</a></li>
+<li><a href="https://github.com/benaclejames/VRCFaceTracking/releases">vrcft / github releases</a></li>
+<li><a href="https://modular-avatar.nadena.dev">modular avatar / modular-avatar.nadena.dev</a></li>
+</ul>
+<h3>vrchat itself</h3>
+<ul class="links">
+<li><a href="https://vrchat.com/download">vrchat / download</a></li>
+<li><a href="https://docs.vrchat.com/docs/osc-overview">vrchat / osc docs</a></li>
+<li><a href="https://vcc.docs.vrchat.com">vrchat / creator companion docs</a></li>
+<li><a href="https://hello.vrchat.com/community-guidelines">vrchat / community guidelines</a></li>
+<li><a href="https://hello.vrchat.com/legal">vrchat / terms of service</a></li>
+</ul>
+</section>
+<section>
+<h1>im ben</h1>
+<h1><a href="https://github.com/Benkillingit" id="wh">about me</a></h1>
+<ul>
+<li><h2>im into coding such as</h2>
+<ul>
+<li><h3>python</h3></li>
+<li><h3>html</h3></li>
+<li><h3>c++</h3></li>
+</ul>
+</li>
+</ul>
+<h3>its been some time playing vrchat and some poeple dont know how to improve better their preformince in the games this way for me help poepl out</h3>
+<h2>find me here</h2>
+<ul class="links">
+<li><a href="https://github.com/Benkillingit">github / Benkillingit</a></li>
+<li><a href="https://www.youtube.com/@Benkillingit_yt">youtube / Benkillingit_yt</a></li>
+<li><a href="https://benkillingit.itch.io">itch.io / benkillingit</a></li>
+<li><a href="https://vrchat.com/home/search/Benkillingit">vrchat / Benkillingit</a></li>
+<li><a href="https://discord.com/users/1315766384382185473">discord / ben_killing_it</a></li>
+</ul>
+<p class="updated">last checked october 2026. links and prices may change, if a link is dead tell me and i will fix it.</p>
+<p class="credit">made by ben / benkillingit</p>
+</section>
+<!-- footer: copyright, the no ads / no trackers promise, a way to report a dead link, and back to top -->
+<footer>
+<h3>copyright 2026 ben / benkillingit. share this page with anyone who needs it, just credit me.</h3>
+<h3>no ads, no trackers, no affiliate links. nothing on this page is paid promotion and i do not collect anything about you.</h3>
+<h3>something wrong or a link is dead? open an issue on my <a href="https://github.com/Benkillingit">github</a> or message me on vrchat.</h3>
+<h3><a href="#">back to top</a></h3>
+</footer>
+</body>
+</html>
